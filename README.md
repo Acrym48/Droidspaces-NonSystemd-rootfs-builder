@@ -90,6 +90,14 @@ not have. As a symlink it is classified as an unknown init and stopped with SIGT
   skips host/none network modes).
 - XFCE autostart runs via an OpenRC service that waits for the X11 socket.
 
+### Devuan Linux (sysvinit, OpenRC or runit)
+
+All Devuan templates leave udev disabled. Droidspaces either mounts the host's
+`/dev` (hardware access) or uses a sparse ext4 image, so there is no need to
+coldplug devices inside the container — and coldplugging Android's block and
+network interfaces can break the phone. Device nodes present at start still work;
+hot-plugged USB/SD devices will not get new nodes automatically.
+
 ### Networking
 
 The templates add a `ds-dhcp` service (runit on Void, dinit on Chimera). It starts
@@ -101,6 +109,18 @@ left alone.
 The templates also create the Android networking groups (`aid_inet` 3003, `aid_net_raw`
 3004, `aid_net_admin` 3005) and add `root` to `aid_inet` and `aid_net_raw`, which is what
 gives network access on Android kernels.
+
+## Android storage
+
+Install these rootfs archives into a **sparse ext4 image** (the app's "Use Sparse
+Image" toggle, or `--rootfs-img` on the CLI). This applies to every Devuan template
+and especially to Guix, whose `/gnu/store` is ~3.7 GB.
+
+A plain directory under `/data` gets a generic SELinux label and can permanently
+corrupt symlinks and libraries; with file-based encryption it can also lose access
+to Android's keyrings and crash the device. The app's archive never forces directory
+mode, so make sure the toggle stays on. The build script only produces `tar.xz`;
+the sparse image itself is created at install time on the device.
 
 ## Layout
 

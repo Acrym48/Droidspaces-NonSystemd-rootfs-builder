@@ -526,7 +526,7 @@ FROM scratch AS export
 LABEL droidspaces.name="Devuan GNU/Linux 6 (Excalibur) - XFCE (sysvinit)" \
       droidspaces.distro="Devuan" \
       droidspaces.description="Devuan 6 XFCE rootfs with sysvinit, basic packages, development tools, and Docker." \
-      droidspaces.author="Droidspaces developers"
+      droidspaces.author="Acrym48"
 
 # Copy the entire filesystem from the customizer stage
 COPY --from=customizer / /
