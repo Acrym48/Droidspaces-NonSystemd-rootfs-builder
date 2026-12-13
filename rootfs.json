@@ -6,11 +6,11 @@
     "description": "Ad\u00e9lie Linux ARM64 with musl libc, native OpenRC init, and XFCE4 desktop. CLI + GUI.",
     "architecture": "aarch64",
     "file": "Adelie-Desktop-openrc",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Adelie-Desktop-openrc-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "7e115066dad4a34376cf0070283f534cfbd37cbd3a4a673cfb9ae91a956e4d74",
-    "size_bytes": 308962904,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Adelie-Desktop-openrc-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "04a2522d34fa827191151dbe9a3f0871f1779c89e163b28b1c8660b7002542fa",
+    "size_bytes": 308988952,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -19,11 +19,11 @@
     "description": "Minimal Ad\u00e9lie Linux ARM64 with musl libc and native OpenRC init. CLI only.",
     "architecture": "aarch64",
     "file": "Adelie-Minimal-openrc",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Adelie-Minimal-openrc-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "fa8bf572631f9838a05da437ccdfba639fb0a3d18417fcc45f054fa56d2697ac",
-    "size_bytes": 12577768,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Adelie-Minimal-openrc-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "9f5d959704f4d3d439ec2be56aee03c3a30fd1ad11c2a6cf61b10e7459ff1a8c",
+    "size_bytes": 12578084,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -32,11 +32,11 @@
     "description": "Alpine Linux ARM64 with musl libc, native OpenRC init, and XFCE4 desktop. CLI + GUI.",
     "architecture": "aarch64",
     "file": "Alpine-Desktop-openrc",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Alpine-Desktop-openrc-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "2b6a73f8364c78474408f7422721fb80b8b42fc15d6af0d52736c29630682209",
-    "size_bytes": 261054160,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Alpine-Desktop-openrc-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "20d060df58639d6955e1db1d8a99e596bafb2e44ce63eb446f231bbbf7eca26d",
+    "size_bytes": 261071528,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -45,11 +45,11 @@
     "description": "Chimera Linux ARM64 with musl libc, native dinit init, and XFCE4 desktop. CLI + GUI.",
     "architecture": "aarch64",
     "file": "Chimera-Desktop-dinit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Chimera-Desktop-dinit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "77698b8d17881852ccd8987117f1f747fb88c341a0fb2d3ec9c54248ac36034a",
-    "size_bytes": 327649968,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Chimera-Desktop-dinit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "a50d25f57615a08d8c8b83be914d3ff0073857af65599daac3a8b4f0e1ad1457",
+    "size_bytes": 328344540,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -58,11 +58,11 @@
     "description": "Minimal Chimera Linux ARM64 with musl libc, FreeBSD userland and native dinit init. CLI only.",
     "architecture": "aarch64",
     "file": "Chimera-Minimal-dinit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Chimera-Minimal-dinit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "1d0e8086051773369b34b8d6484be03aa42b92d1813e7f6d00cdea91d6f64008",
-    "size_bytes": 19586368,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Chimera-Minimal-dinit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "25cd644a716932f9b8f1c756801351f80b05c1d4bf64cf7a8c464cac4d822d19",
+    "size_bytes": 19577660,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -71,11 +71,11 @@
     "description": "Minimal Devuan 6 rootfs with OpenRC and basic packages.",
     "architecture": "aarch64",
     "file": "Devuan-6-Minimal-openrc",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Devuan-6-Minimal-openrc-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "7384b17849828388d02d0d22e5ef7ea4bfead9278e5339771b781f2fcdd013dc",
-    "size_bytes": 94920496,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Devuan-6-Minimal-openrc-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "39d9f1224404d1dafe2ef87ab599914b5764189b3100491b1d1463019f1b14fc",
+    "size_bytes": 94927464,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -84,11 +84,11 @@
     "description": "Minimal Devuan 6 rootfs with runit and basic packages.",
     "architecture": "aarch64",
     "file": "Devuan-6-Minimal-runit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Devuan-6-Minimal-runit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "d0ceedc6333ea569fe4c572da8de9d63cf9f1089e0a32c04f1f8f00295cc5c71",
-    "size_bytes": 94786020,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Devuan-6-Minimal-runit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "517446d1be56695474637a60c529e66768bc853a4c74ad4307567738b9844586",
+    "size_bytes": 94842688,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -97,11 +97,11 @@
     "description": "Minimal Devuan 6 rootfs with sysvinit and basic packages.",
     "architecture": "aarch64",
     "file": "Devuan-6-Minimal-sysvinit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Devuan-6-Minimal-sysvinit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "824fee6aee31270a923a45aa26bb8a23268d2847f94b06cd90ff02014c824ce0",
-    "size_bytes": 94772804,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Devuan-6-Minimal-sysvinit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "a89bf9b6813525ca9e61e5aa85514f2505337744b62125c90737e8900ba3a1f7",
+    "size_bytes": 94787780,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -110,11 +110,11 @@
     "description": "Devuan 6 XFCE rootfs with OpenRC, basic packages, development tools, and Docker.",
     "architecture": "aarch64",
     "file": "Devuan-6-Desktop-openrc",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Devuan-6-Desktop-openrc-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "fdf8805dcda74ea59493e68a55f7813380593b76f8ea9cfd58e8c4221878fd8c",
-    "size_bytes": 641447340,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Devuan-6-Desktop-openrc-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "262080ace8bd9b888f62dcfd02afa7501dbef3244b34d7d7994f6460903ddff5",
+    "size_bytes": 641616944,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -123,11 +123,11 @@
     "description": "Devuan 6 XFCE rootfs with runit, basic packages, development tools, and Docker.",
     "architecture": "aarch64",
     "file": "Devuan-6-Desktop-runit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Devuan-6-Desktop-runit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "1f8e9dddaeb567c3fc69fb6e45f68e4d71fde37501dd3bfd4fbf396ab4dcaf43",
-    "size_bytes": 641985704,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Devuan-6-Desktop-runit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "0cc60b4e54f7a3f4c3db83e6c893cd7bb16f53be7d19ed7073d5a07b6caa7812",
+    "size_bytes": 642032932,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -136,11 +136,11 @@
     "description": "Devuan 6 XFCE rootfs with sysvinit, basic packages, development tools, and Docker.",
     "architecture": "aarch64",
     "file": "Devuan-6-Desktop-sysvinit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Devuan-6-Desktop-sysvinit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "73aede9df196b5287231bdcef7a5a16198db97120e7b08159f4a33de8b370f79",
-    "size_bytes": 641992368,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Devuan-6-Desktop-sysvinit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "b5b2a1aee65042ad6f1d1b90b175bb67235803bce2428c30b2d965a7e408fc4e",
+    "size_bytes": 642149328,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -149,11 +149,11 @@
     "description": "Void Linux ARM64 with glibc, native runit init, and XFCE4 desktop. CLI + GUI.",
     "architecture": "aarch64",
     "file": "Void-Desktop-runit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Void-Desktop-runit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "9c259b6088366d78340c61dae1a3302df749eb2c588e9072c723217e9dee3f82",
-    "size_bytes": 300388296,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Void-Desktop-runit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "d3ec4cda53dfecd42649ac806235b8f60766fcbff212303188ea9e0160dcea03",
+    "size_bytes": 301386208,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -162,11 +162,11 @@
     "description": "Minimal Void Linux ARM64 with glibc and native runit init. CLI only.",
     "architecture": "aarch64",
     "file": "Void-Minimal-runit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Void-Minimal-runit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "d4ebea5deea869e87ac9dfa8207dd008fb44b6520dce1075197b0cdf6f881358",
-    "size_bytes": 65053272,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Void-Minimal-runit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "a43879de8797a2c6dc812da30e2aefe8b4f18b596a6c13cad76a92a2cfd29e42",
+    "size_bytes": 65065036,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -175,11 +175,11 @@
     "description": "Void Linux ARM64 with musl libc, native runit init, and XFCE4 desktop. CLI + GUI.",
     "architecture": "aarch64",
     "file": "Void-musl-Desktop-runit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Void-musl-Desktop-runit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "80085ac5297a60e5ffaf13020291f81343e026c6c3f259590030c659a513afd3",
-    "size_bytes": 290436928,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Void-musl-Desktop-runit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "e9b8c7cb0f8abceab6a54be887e588f7d700f56993376c35a8f3d518b02ba698",
+    "size_bytes": 291257668,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   },
   {
     "author": "Acrym48",
@@ -188,10 +188,10 @@
     "description": "Minimal Void Linux ARM64 with musl and native runit init. CLI only.",
     "architecture": "aarch64",
     "file": "Void-musl-Minimal-runit",
-    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261206-055948/Void-musl-Minimal-runit-Droidspaces-rootfs-aarch64-20261206-v20261206-055948.tar.xz",
-    "sha256": "f48dc3ca461f3a79246c34798bd0e2979cd829c2c6af879357edbb1c653e55ac",
-    "size_bytes": 54557660,
-    "version": "v20261206-055948",
-    "build_date": "20261206"
+    "download_url": "https://github.com/Acrym48/Droidspaces-NonSystemd-rootfs-builder/releases/download/v20261213-115317/Void-musl-Minimal-runit-Droidspaces-rootfs-aarch64-20261213-v20261213-115317.tar.xz",
+    "sha256": "066094f1564d8aca0254748efb3cab823d5b13cfe4e6ad3b7e69009c203107a0",
+    "size_bytes": 54582848,
+    "version": "v20261213-115317",
+    "build_date": "20261213"
   }
 ]
